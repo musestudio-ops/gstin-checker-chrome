@@ -1,0 +1,1 @@
+{"action":{"default_popup":"popup.html","default_title":"GSTIN Checker"},"description":"Check India GSTIN, PAN and IFSC formats (checksum included) in one click. Screening only; registry status needs an official lookup. By Muse Studio.","host_permissions":[],"manifest_version":3,"name":"GSTIN Checker — India GSTIN/PAN/IFSC format check","permissions":[],"version":"1.0.0"}
